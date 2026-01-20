@@ -1,0 +1,5 @@
+{
+  "name": "NEIS 자율활동 생성기 (AI High School Record Assistant)",
+  "description": "고등학교 생활기록부 자율활동 특기사항을 AI를 통해 전문적으로 작성하고 관리하는 도구입니다. 개인별/일괄 작성을 지원하며 1500바이트 제한을 준수합니다.",
+  "requestFramePermissions": []
+}
